@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Photo Booth</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="floating"></div>
+<div class="floating2"></div>
+
+<h1> Photo Booth </h1>
+
+<div class="container">
+
+<div class="camera-section">
+
+<div class="frame" id="frame">
+
+<video id="video" autoplay></video>
+<canvas id="canvas"></canvas>
+
+<div id="countdown"></div>
+
+</div>
+
+<div class="controls">
+
+<button onclick="startCountdown()">📸 Take Photo</button>
+<button onclick="createStrip()">📷 Photo Strip</button>
+
+<select onchange="setFilter(this.value)">
+<option value="none">Normal</option>
+<option value="grayscale(100%)">Black & White</option>
+<option value="sepia(80%)">Vintage</option>
+<option value="contrast(180%)">Contrast</option>
+<option value="brightness(120%)">Bright</option>
+<option value="blur(2px)">Soft Blur</option>
+</select>
+
+<input type="color" onchange="changeFrame(this.value)">
+
+</div>
+
+<div class="stickers">
+<button onclick="addSticker('꩜ .ᐟ')">꩜ .ᐟ</button>
+<button onclick="addSticker('₍^. .^₎⟆')">₍^. .^₎⟆</button>
+<button onclick="addSticker('⭐')">⭐</button>
+<button onclick="addSticker('୨୧')">୨୧</button>
+</div>
+
+</div>
+
+<div class="gallery-section">
+<h2>ִ </h2> 
+<div id="gallery"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
